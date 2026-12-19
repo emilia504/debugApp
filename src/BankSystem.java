@@ -1,6 +1,10 @@
 public class BankSystem {
-
-    public static void main(String[] args) {
+/*8
+ * Główna funkcja programu
+ * @param args - tablica argumentów
+ * @return errorCode - kod błędu
+ */
+    public static int main(String[] args) {
         BankAccount account1 = new BankAccount("Anna", 10000);
         BankAccount account2 = new BankAccount("Jan", 2000);
 
@@ -18,5 +22,7 @@ public class BankSystem {
         System.out.println("\n===== KONIEC PROGRAMU =====");
         System.out.println("Saldo Anny: " + account1.getBalance());
         System.out.println("Saldo Jana: " + account2.getBalance());
+
+        return 0;
     }
 }
